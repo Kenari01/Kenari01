@@ -66,8 +66,8 @@
   <a href="https://www.linkedin.com/in/kenari-cheng-93276b440/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://kenari01.github.io/LTDF-Boutique-fictive/">
-    <img src="https://img.shields.io/badge/Dernier_Projet-7000FF?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <a href="#">
+    <img src="https://img.shields.io/badge/Portfolio-7000FF?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="mailto:kenari.cheng@icloud.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
