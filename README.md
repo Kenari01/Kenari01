@@ -66,7 +66,7 @@
   <a href="https://www.linkedin.com/in/kenari-cheng-93276b440/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="#">
+  <a href="https://kenari01.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-7000FF?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="mailto:kenari.cheng@icloud.com">
